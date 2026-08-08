@@ -38,3 +38,8 @@ pub use parser::{
     parse_external_call, parse_fresh, parse_shorter_head_reading, parse_unit_value, trim_quotes,
     trim_quotes_str, unescape_unquote_string,
 };
+
+//FORK/SOURCETRAIT
+pub use crate::parse_shape_specs::{
+    parse_type, parse_shape_name,
+};
